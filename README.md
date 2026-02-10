@@ -1,0 +1,1 @@
+This project develops strong systems programming skills in C, with a focus on concurrency, networking, and robust program design. It requires implementing multi-threaded components, handling socket-based communication, parsing structured input, and safely managing shared state to coordinate real-time events.
