@@ -1,0 +1,13 @@
+Error: Station -23 does not exist
+Error: Invalid 'duration' value (900)
+Error: Invalid 'earliest' time (-1)
+Error: Invalid 'duration' value (-1)
+Error: Invalid 'duration' value (5)
+Error: Station -3 does not exist
+Error: Station 512 does not exist
+TRAIN 1234 not scheduled at station 0
+Error: Station 8 does not exist
+Error: Invalid request provided
+Error: Invalid request provided
+Error: Invalid request provided
+Error: Invalid request provided
