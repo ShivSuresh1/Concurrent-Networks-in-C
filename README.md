@@ -1,6 +1,6 @@
 # Train Traffic Control Network – Skills Overview
 
-This project implements a networked **train traffic control system** written in C, using sockets and multithreading to coordinate a controller node with multiple station nodes. The goal was to design a correct, concurrent networked system while maintaining predictable behavour and clean outputs.
+This project implements a networked **train traffic control system** written in C, using sockets and multithreading to coordinate a controller node with multiple station nodes. The goal was to design a correct, concurrent networked system while maintaining predictable behavour and clean outputs. This project was developed as a part of COMP2310 Systems, Networks, and Concurrency at the Australian National University.
 
 ## Core Skills Demonstrated
 
